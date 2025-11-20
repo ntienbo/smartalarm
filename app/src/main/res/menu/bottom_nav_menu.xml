@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_alarm_list"
+        android:icon="@drawable/ic_alarm"
+        android:title="Danh sách" />
+
+    <item
+        android:id="@+id/navigation_add_alarm"
+        android:icon="@drawable/ic_add"
+        android:title="Thêm báo thức" />
+
+    <item
+        android:id="@+id/navigation_ringtones"
+        android:icon="@drawable/ic_music"
+        android:title="Nhạc chuông" />
+</menu>

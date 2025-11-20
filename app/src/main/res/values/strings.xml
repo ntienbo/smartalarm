@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Smart Alarm</string>
+    <string name="alarm_list">Danh sách báo thức</string>
+    <string name="add_alarm">Thêm báo thức</string>
+    <string name="ringtones">Nhạc chuông</string>
+    <string name="set_time">Đặt thời gian</string>
+    <string name="alarm_label">Nhãn báo thức</string>
+    <string name="repeat">Lặp lại</string>
+    <string name="ringtone">Nhạc chuông</string>
+    <string name="volume">Âm lượng</string>
+    <string name="math_challenge">Thử thách toán học</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Sửa</string>
+    <string name="monday">Thứ 2</string>
+    <string name="tuesday">Thứ 3</string>
+    <string name="wednesday">Thứ 4</string>
+    <string name="thursday">Thứ 5</string>
+    <string name="friday">Thứ 6</string>
+    <string name="saturday">Thứ 7</string>
+    <string name="sunday">Chủ nhật</string>
+    <string name="math_problem">Giải bài toán để tắt báo thức</string>
+    <string name="answer">Đáp án</string>
+    <string name="submit">Gửi</string>
+    <string name="incorrect_answer">Sai rồi! Thử lại.</string>
+    <string name="alarm_stopped">Báo thức đã tắt</string>
+    <string name="action_settings">Setting</string>
+
+</resources>
